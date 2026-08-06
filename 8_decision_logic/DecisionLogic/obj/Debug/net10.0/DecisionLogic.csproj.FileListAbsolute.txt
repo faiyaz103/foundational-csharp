@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\bin\Debug\net10.0\DecisionLogic.exe
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\bin\Debug\net10.0\DecisionLogic.deps.json
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\bin\Debug\net10.0\DecisionLogic.runtimeconfig.json
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\bin\Debug\net10.0\DecisionLogic.dll
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\bin\Debug\net10.0\DecisionLogic.pdb
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.AssemblyInfo.cs
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.sourcelink.json
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.dll
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\refint\DecisionLogic.dll
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.pdb
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\DecisionLogic.genruntimeconfig.cache
+E:\Development\foundational-csharp\8_decision_logic\DecisionLogic\obj\Debug\net10.0\ref\DecisionLogic.dll
