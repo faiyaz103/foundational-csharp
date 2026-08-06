@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\6_console_app\TestProject\bin\Debug\net10.0\TestProject.exe
+E:\Development\foundational-csharp\6_console_app\TestProject\bin\Debug\net10.0\TestProject.deps.json
+E:\Development\foundational-csharp\6_console_app\TestProject\bin\Debug\net10.0\TestProject.runtimeconfig.json
+E:\Development\foundational-csharp\6_console_app\TestProject\bin\Debug\net10.0\TestProject.dll
+E:\Development\foundational-csharp\6_console_app\TestProject\bin\Debug\net10.0\TestProject.pdb
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfo.cs
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.sourcelink.json
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.dll
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\refint\TestProject.dll
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.pdb
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
+E:\Development\foundational-csharp\6_console_app\TestProject\obj\Debug\net10.0\ref\TestProject.dll
