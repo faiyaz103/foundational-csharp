@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\bin\Debug\net10.0\ClassLibrayProject.exe
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\bin\Debug\net10.0\ClassLibrayProject.deps.json
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\bin\Debug\net10.0\ClassLibrayProject.runtimeconfig.json
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\bin\Debug\net10.0\ClassLibrayProject.dll
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\bin\Debug\net10.0\ClassLibrayProject.pdb
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.AssemblyInfo.cs
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.sourcelink.json
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.dll
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\refint\ClassLibrayProject.dll
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.pdb
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ClassLibrayProject.genruntimeconfig.cache
+E:\Development\foundational-csharp\7_dotnet_class_library\ClassLibrayProject\obj\Debug\net10.0\ref\ClassLibrayProject.dll
