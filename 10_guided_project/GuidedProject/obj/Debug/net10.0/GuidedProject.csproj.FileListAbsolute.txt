@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.AssemblyInfo.cs
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.sourcelink.json
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\bin\Debug\net10.0\GuidedProject.exe
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\bin\Debug\net10.0\GuidedProject.deps.json
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\bin\Debug\net10.0\GuidedProject.runtimeconfig.json
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\bin\Debug\net10.0\GuidedProject.dll
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\bin\Debug\net10.0\GuidedProject.pdb
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.dll
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\refint\GuidedProject.dll
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.pdb
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\GuidedProject.genruntimeconfig.cache
+E:\Development\foundational-csharp\10_guided_project\GuidedProject\obj\Debug\net10.0\ref\GuidedProject.dll
