@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\12_loops\Loops\bin\Debug\net10.0\Loops.exe
+E:\Development\foundational-csharp\12_loops\Loops\bin\Debug\net10.0\Loops.deps.json
+E:\Development\foundational-csharp\12_loops\Loops\bin\Debug\net10.0\Loops.runtimeconfig.json
+E:\Development\foundational-csharp\12_loops\Loops\bin\Debug\net10.0\Loops.dll
+E:\Development\foundational-csharp\12_loops\Loops\bin\Debug\net10.0\Loops.pdb
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.AssemblyInfo.cs
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.sourcelink.json
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.dll
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\refint\Loops.dll
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.pdb
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\Loops.genruntimeconfig.cache
+E:\Development\foundational-csharp\12_loops\Loops\obj\Debug\net10.0\ref\Loops.dll
