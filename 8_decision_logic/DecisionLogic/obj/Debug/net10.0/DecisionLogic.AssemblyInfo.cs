@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DecisionLogic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ced216e41ba7387de99f22d5cf0e0b6b36c6ba1d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77c2f0c895cac2041adb4d8de4fe81a4471b4d3d")]
 [assembly: System.Reflection.AssemblyProductAttribute("DecisionLogic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DecisionLogic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClassLibrayProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fa6369e3d091c94123e5dbf319c6bd54e4e98ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77c2f0c895cac2041adb4d8de4fe81a4471b4d3d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClassLibrayProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClassLibrayProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
