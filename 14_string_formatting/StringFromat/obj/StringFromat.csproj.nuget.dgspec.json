@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj": {}
+    "e:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj": {}
   },
   "projects": {
-    "E:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj": {
+    "e:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj",
+        "projectUniqueName": "e:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj",
         "projectName": "StringFromat",
-        "projectPath": "E:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj",
+        "projectPath": "e:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\StringFromat.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "E:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\obj\\",
+        "outputPath": "e:\\Development\\foundational-csharp\\14_string_formatting\\StringFromat\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
