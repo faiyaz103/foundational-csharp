@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\13_data_types\DataTypes\bin\Debug\net10.0\DataTypes.exe
+E:\Development\foundational-csharp\13_data_types\DataTypes\bin\Debug\net10.0\DataTypes.deps.json
+E:\Development\foundational-csharp\13_data_types\DataTypes\bin\Debug\net10.0\DataTypes.runtimeconfig.json
+E:\Development\foundational-csharp\13_data_types\DataTypes\bin\Debug\net10.0\DataTypes.dll
+E:\Development\foundational-csharp\13_data_types\DataTypes\bin\Debug\net10.0\DataTypes.pdb
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.AssemblyInfo.cs
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.sourcelink.json
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.dll
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\refint\DataTypes.dll
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.pdb
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\DataTypes.genruntimeconfig.cache
+E:\Development\foundational-csharp\13_data_types\DataTypes\obj\Debug\net10.0\ref\DataTypes.dll
