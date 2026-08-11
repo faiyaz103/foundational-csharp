@@ -1,0 +1,15 @@
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\bin\Debug\net10.0\StringFromat.exe
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\bin\Debug\net10.0\StringFromat.deps.json
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\bin\Debug\net10.0\StringFromat.runtimeconfig.json
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\bin\Debug\net10.0\StringFromat.dll
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\bin\Debug\net10.0\StringFromat.pdb
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.GeneratedMSBuildEditorConfig.editorconfig
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.AssemblyInfoInputs.cache
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.AssemblyInfo.cs
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.csproj.CoreCompileInputs.cache
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.sourcelink.json
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.dll
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\refint\StringFromat.dll
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.pdb
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\StringFromat.genruntimeconfig.cache
+E:\Development\foundational-csharp\14_string_formatting\StringFromat\obj\Debug\net10.0\ref\StringFromat.dll
